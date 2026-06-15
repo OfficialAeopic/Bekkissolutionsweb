@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>About Bekki | Bekki's Solutions and Things | Bryan, TX</title>
+<meta name="description" content="Meet Rebeccah (Bekki) Lopez, owner of Bekki's Solutions and Things LLC. Twenty years of tax and business expertise, Bryan TX community roots, and personal service you cannot find at a chain.">
+<meta name="theme-color" content="#1A1A2E">
+<link rel="canonical" href="https://bekkissolutions.com/about/">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/logo-full.png">
+<link rel="stylesheet" href="../css/premium.css">
+<style>
+  /* About page scoped overrides.
+     Banner: brand-gradient + teal/gold accents (no photo) so about-community.jpg is not repeated.
+     Founder portrait: reframed so Bekki's face sits cleanly in the upper third. Source is 215x348
+     (subject head ~y=18%, arms-crossed at ~y=55%). With aspect-ratio 4/5 and object-position
+     "center 12%", her face lands in upper third without a heavy crop. Wider frame too. */
+  .page-hero-bg--gradient{
+    background:
+      radial-gradient(ellipse 70% 55% at 18% 12%, rgba(0,180,216,0.28), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 92% 88%, rgba(201,168,76,0.22), transparent 60%),
+      linear-gradient(155deg,#0E0E1B 0%,#1A1A2E 45%,#0E0E1B 100%);
+    transform:none;
+    animation:none;
+  }
+  .page-hero--brand::before{
+    background:
+      radial-gradient(ellipse 80% 65% at 28% 30%, transparent 0%, rgba(14,14,27,0.45) 70%, rgba(14,14,27,0.85) 100%),
+      linear-gradient(180deg, rgba(14,14,27,0.35) 0%, rgba(14,14,27,0.0) 35%, rgba(14,14,27,0.92) 100%);
+  }
+  .page-hero--brand::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background-image:
+      linear-gradient(0deg, transparent 0, transparent calc(50% - 0.5px), rgba(201,168,76,0.06) calc(50% - 0.5px), rgba(201,168,76,0.06) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+      linear-gradient(90deg, transparent 0, transparent calc(50% - 0.5px), rgba(0,180,216,0.06) calc(50% - 0.5px), rgba(0,180,216,0.06) calc(50% + 0.5px), transparent calc(50% + 0.5px));
+    background-size:64px 64px, 64px 64px;
+    pointer-events:none;
+    opacity:0.55;
+  }
+  /* Tighten founder portrait framing: face in upper third, no off-center crop. */
+  .founder-portrait{aspect-ratio:4/5; max-width:320px}
+  .founder-portrait img{object-position:center 12%}
+  @media(max-width:560px){
+    .founder-portrait{aspect-ratio:4/5; max-width:100%}
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor-halo" id="cursor-halo" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+<header class="nav-shell" id="nav-shell">
+  <a href="/" class="nav-mark" aria-label="Bekki's Solutions home">
+    <img src="../images/logo-full.png" alt="Bekki's Solutions and Things logo" class="nav-mark-icon">
+    <span class="nav-mark-text">Bekki's<em>Solutions &amp; Things</em></span>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li class="nav-has-drop"><a href="/services/">Services <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
+        <div class="nav-drop">
+          <a class="nav-drop-overview" href="/services/">All Services &rarr;</a>
+          <a href="/services/tax-preparation-personal/">Tax Preparation (Personal)</a>
+          <a href="/services/tax-preparation-business/">Tax Preparation (Business)</a>
+          <a href="/services/tax-consultation/">Tax Consultation</a>
+          <a href="/services/business-formation/">Business Formation</a>
+          <a href="/services/credit-repair/">Credit Repair</a>
+          <a href="/services/payroll/">Payroll Services</a>
+          <a href="/services/bookkeeping/">Bookkeeping</a>
+        </div>
+      </li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/about/" class="is-active">About Bekki</a></li>
+    </ul>
+    <a href="tel:9794461626" class="nav-phone">(979) 446-1626</a>
+    <a href="https://calendly.com/bekkistaxesandmore/30min" class="nav-cta" target="_blank" rel="noopener">Book</a>
+    <button type="button" class="nav-hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-drawer" role="dialog" aria-label="Mobile menu">
+  <a href="/">Home</a>
+  <a href="/services/">Services</a>
+  <div class="mobile-sub">
+    <a href="/services/tax-preparation-personal/">Tax Preparation (Personal)</a>
+    <a href="/services/tax-preparation-business/">Tax Preparation (Business)</a>
+    <a href="/services/tax-consultation/">Tax Consultation</a>
+    <a href="/services/business-formation/">Business Formation</a>
+    <a href="/services/credit-repair/">Credit Repair</a>
+    <a href="/services/payroll/">Payroll Services</a>
+    <a href="/services/bookkeeping/">Bookkeeping</a>
+  </div>
+  <a href="/contact/">Contact</a>
+  <a href="/about/">About Bekki</a>
+  <a href="https://calendly.com/bekkistaxesandmore/30min" class="mobile-cta" target="_blank" rel="noopener">Book Free Consult</a>
+  <a href="tel:9794461626" style="color:var(--gold-soft);font-family:var(--fm);font-size:13px;letter-spacing:0.2em;margin-top:8px">(979) 446-1626</a>
+</div>
+
+<section class="page-hero page-hero--brand" style="background:#0E0E1B">
+  <!-- Brand gradient + texture banner. No photo, because the only About-page photo is the founder portrait
+       (founder-story) and the Bryan TX community image (founder-community) below. Using a photo here would
+       repeat one of those. -->
+  <div class="page-hero-bg page-hero-bg--gradient" aria-hidden="true"></div>
+  <div class="page-hero-streak" aria-hidden="true"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-crumb"><a href="/">Home</a> &middot; About Bekki</div>
+    <h1>The person behind<br><em>every return.</em></h1>
+    <p class="lead">You do not just need a tax preparer. You need someone who understands your situation, your goals, and your community. That is what Bekki Lopez has been for clients across the Brazos Valley for two decades.</p>
+    <div class="page-hero-ctas">
+      <a href="https://calendly.com/bekkistaxesandmore/30min" class="btn btn-primary" target="_blank" rel="noopener">Book a Free Consult</a>
+      <a href="/services/" class="btn btn-ghost">View Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER STORY: rich block (real portrait, small + community image) replaces the bare-stats strip. QA P1-1 -->
+<section class="founder-story">
+  <div class="founder-grid">
+    <div class="founder-visual reveal">
+      <div class="founder-portrait">
+        <!-- Low-res real photo (215x348). Replace with high-res headshot when available. -->
+        <img src="../assets/images/bekki-lopez-portrait.jpg" alt="Rebeccah (Bekki) Lopez, founder of Bekki's Solutions and Things">
+        <span class="founder-portrait-tag">Rebeccah Lopez</span>
+      </div>
+      <div class="founder-community">
+        <img src="../images/about-community.jpg" alt="Bryan, TX community where Bekki's Solutions serves clients">
+        <span class="founder-community-tag">Bryan, TX</span>
+      </div>
+    </div>
+    <div class="founder-text">
+      <span class="section-eyebrow">Her Story</span>
+      <h2>Rebeccah Lopez. Known<br>to her clients as <em>Bekki.</em></h2>
+      <p>She did not start a tax business because it was trendy. She started it because she had spent two decades watching people in her community get confused, overcharged, or simply ignored by services that treated them like an assembly line.</p>
+      <p>With over twenty years of hands-on experience in tax preparation and financial consulting, Bekki formally launched Bekki's Solutions and Things LLC in December 2021, setting up her office in Suite 219 at Metro Centre on South Texas Avenue in Bryan, TX. Not a franchise. Not a chain. A professional office with a community businesswoman behind the desk.</p>
+      <p>What makes Bekki different is not just the credentials. It is the fact that she remembers your situation from year to year. It is the fact that she picks up the phone. It is the fact that when you get an IRS letter at 9 PM in February, you know exactly who to call.</p>
+      <p>As a small, owner-operated firm in the Brazos Valley, Bekki takes genuine pride in serving her community, especially first-generation business owners, freelancers, and families who may not have access to the big-firm advisors downtown. Her services are professional. Her prices are fair. Her attention is personal.</p>
+      <div class="founder-creds">
+        <span class="founder-cred gold">BBB A+ Accredited</span>
+        <span class="founder-cred">20+ Years Experience</span>
+        <span class="founder-cred">7 Services, One Roof</span>
+        <span class="founder-cred gold">Owner-Operated Since 2021</span>
+      </div>
+      <div style="margin-top:30px;display:flex;gap:14px;flex-wrap:wrap">
+        <a href="https://calendly.com/bekkistaxesandmore/30min" class="btn btn-primary" target="_blank" rel="noopener">Book a Free Consult</a>
+        <a href="/services/" class="btn btn-outline-teal">View Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="section band-navy">
+  <div class="section-inner">
+    <div class="text-center reveal">
+      <span class="section-eyebrow">What Drives Her Work</span>
+      <h2 class="section-title">The values behind<br><em>every client relationship.</em></h2>
+    </div>
+    <div class="values-grid" style="margin-top:48px">
+      <div class="value-card reveal reveal-delay-1">
+        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+        <h3>Genuine care</h3>
+        <p>Bekki treats every client situation as if it were her own. No file gets rubber-stamped. Every return gets her full attention, from a simple W-2 to a complex multi-entity business return.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-2">
+        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
+        <h3>Community first</h3>
+        <p>Bekki is not just a business in Bryan. She is a neighbor. She understands the local economy, the industries people work in, and the financial pressures families and small businesses face here.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-3">
+        <div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h3>Transparency always</h3>
+        <p>You will always know what Bekki is doing with your financials and why. No surprises, no hidden fees, no confusing jargon. Clear explanations are part of the service.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" aria-label="Free consultation">
+  <div class="section-inner">
+    <span class="section-eyebrow">Let's Talk</span>
+    <h2 class="section-title">Ready to work with<br><em>a real advisor?</em></h2>
+    <p class="section-lede">A 30-minute consultation, free, no obligation. Bekki will tell you honestly whether you are a fit, and what next steps make sense.</p>
+    <div class="hero-ctas">
+      <a href="https://calendly.com/bekkistaxesandmore/30min" class="btn btn-gold btn-lg" target="_blank" rel="noopener">Schedule Online</a>
+      <a href="tel:9794461626" class="btn btn-ghost btn-lg">(979) 446-1626</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="/" aria-label="Bekki's Solutions home"><img src="../images/logo-full.png" alt="Bekki's Solutions and Things logo" class="nav-mark-icon"></a>
+      <p>Tax preparation, bookkeeping, payroll, and business consulting in Bryan, TX. Professional expertise with a personal touch.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/bekkistaxes/" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/bekkis_solutions_and_things_/" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Services</h4>
+      <ul>
+        <li><a href="/services/tax-preparation-personal/">Tax Preparation (Personal)</a></li>
+        <li><a href="/services/tax-preparation-business/">Tax Preparation (Business)</a></li>
+        <li><a href="/services/tax-consultation/">Tax Consultation</a></li>
+        <li><a href="/services/business-formation/">Business Formation</a></li>
+        <li><a href="/services/credit-repair/">Credit Repair</a></li>
+        <li><a href="/services/payroll/">Payroll Services</a></li>
+        <li><a href="/services/bookkeeping/">Bookkeeping</a></li>
+      </ul>
+    </div>
+    <div class="footer-col"><h4>Company</h4>
+      <ul>
+        <li><a href="/about/">About Bekki</a></li>
+        <li><a href="/contact/">Contact Us</a></li>
+        <li><a href="https://calendly.com/bekkistaxesandmore/30min" target="_blank" rel="noopener">Book a Free Consultation</a></li>
+        <li><a href="https://bekkissolutionsandthings.taxdome.com/en-us/signup" target="_blank" rel="noopener">Client Portal (TaxDome)</a></li>
+      </ul>
+    </div>
+    <div class="footer-col"><h4>Contact</h4>
+      <div class="footer-contact-item">3833 South Texas Avenue<br>Metro Centre, Suite 219<br>Bryan, TX 77802</div>
+      <div class="footer-contact-item"><a href="tel:9794461626">(979) 446-1626</a></div>
+      <div class="footer-contact-item">Mon to Fri, 10:00 AM to 5:00 PM</div>
+      <a href="https://bekkissolutionsandthings.taxdome.com/en-us/signup" class="footer-portal-btn" target="_blank" rel="noopener">Existing Client Portal &rarr;</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Bekki's Solutions and Things LLC &middot; Bryan, TX</span>
+    <span>Premium showcase by <a href="https://aeopic.com">Aeopic</a></span>
+  </div>
+</footer>
+
+<script src="../js/premium.js"></script>
+</body>
+</html>

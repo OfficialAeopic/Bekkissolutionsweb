@@ -1,0 +1,9 @@
+# internal / never publish
+lead-research.md
+IMAGE_PROMPTS.md
+CLAUDE.md
+docs/
+social-media/
+assets/scraped/
+*.py
+*.log
